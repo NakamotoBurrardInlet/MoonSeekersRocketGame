@@ -1,0 +1,123 @@
+/* static/css/style.css */
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+    color: #0f0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#3d-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+}
+
+#hud {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    width: 400px;
+    padding: 20px;
+    background: rgba(0, 20, 0, 0.75);
+    border: 2px solid #0f0;
+    border-radius: 5px;
+    z-index: 2;
+    text-transform: uppercase;
+}
+
+.header h1 {
+    margin: 0 0 5px 0;
+    color: #0f0;
+    font-size: 24px;
+    text-align: center;
+}
+
+.header p {
+    margin: 0;
+    font-size: 14px;
+    text-align: center;
+    color: #0c0;
+}
+
+.gauge-container {
+    margin-top: 20px;
+}
+
+.gauge-container h2 {
+    font-size: 16px;
+    border-bottom: 1px solid #0f0;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.gauge {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.gauge label {
+    flex-basis: 35%;
+}
+
+.gauge-bar-bg {
+    flex-grow: 1;
+    height: 20px;
+    background-color: #030;
+    border: 1px solid #060;
+    padding: 2px;
+}
+
+.gauge-bar {
+    height: 100%;
+    width: 0%;
+    transition: width 0.1s linear;
+}
+
+.gauge-bar.solar { background-color: #ff0; }
+.gauge-bar.pressure { background-color: #f00; }
+.gauge-bar.safety { background-color: #00f; }
+
+.gauge span {
+    flex-basis: 15%;
+    text-align: right;
+    font-weight: bold;
+}
+
+#instructions {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 16px;
+    animation: blink 1.5s linear infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0.5; }
+}
+
+#launch-status {
+    margin-top: 20px;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#launch-status.success {
+    background-color: #0f0;
+    color: #000;
+}
+
+#launch-status.failure {
+    background-color: #f00;
+    color: #fff;
+}
+
+.hidden {
+    display: none;
+}

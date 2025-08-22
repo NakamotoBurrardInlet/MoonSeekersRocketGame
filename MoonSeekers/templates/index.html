@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOON SEEKERS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div id="3d-container"></div>
+
+    <div id="hud">
+        <div class="header">
+            <h1>MOON SEEKERS</h1>
+            <p>MISSION: LUNAR ORBIT</p>
+        </div>
+        <div class="gauge-container">
+            <h2>SYSTEMS STATUS</h2>
+            <div class="gauge">
+                <label>SOLAR CHARGE</label>
+                <div class="gauge-bar-bg">
+                    <div id="solar-bar" class="gauge-bar solar"></div>
+                </div>
+                <span id="solar-value">0%</span>
+            </div>
+            <div class="gauge">
+                <label>FUEL PRESSURE</label>
+                <div class="gauge-bar-bg">
+                    <div id="pressure-bar" class="gauge-bar pressure"></div>
+                </div>
+                <span id="pressure-value">0%</span>
+            </div>
+            <div class="gauge">
+                <label>LAUNCH SAFETY</label>
+                <div class="gauge-bar-bg">
+                    <div id="safety-bar" class="gauge-bar safety"></div>
+                </div>
+                <span id="safety-value">0%</span>
+            </div>
+        </div>
+        <div id="instructions">
+            Press [SPACEBAR] at 100% on all systems to launch!
+        </div>
+        <div id="launch-status" class="hidden"></div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>
